@@ -1,0 +1,8 @@
+Package: com.dylix.xprivatespace
+Name: IGPrivateSpace
+Version: 0.9.3
+Architecture: iphoneos-arm64
+Maintainer: Dylix Local Build
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Description: Private space container that embeds Instagram web in an ephemeral WKWebView
